@@ -2,15 +2,15 @@
 
 **Your gateway to any device.**
 
-![Status](https://img.shields.io/badge/status-planning-orange) ![iOS](https://img.shields.io/badge/iOS-Swift-FA7343) ![Android](https://img.shields.io/badge/Android-Kotlin-7F52FF) ![License](https://img.shields.io/badge/license-Apache%202.0-blue)
+![Status](https://img.shields.io/badge/status-mobile%20prototypes-orange) ![iOS](https://img.shields.io/badge/iOS-Swift-FA7343) ![Android](https://img.shields.io/badge/Android-Kotlin-7F52FF) ![License](https://img.shields.io/badge/license-Apache%202.0-blue)
 
-Gapura is a planned open-source, native mobile application for accessing web interfaces hosted by embedded hardware. It is designed as a **universal embedded web application runtime with intelligent caching**, making existing hardware webpages feel like regular mobile apps without requiring developers to rebuild their interfaces.
+Gapura is an open-source project for accessing web interfaces hosted by embedded hardware from native mobile apps. It is designed as a **universal embedded web application runtime with intelligent caching**, making existing hardware webpages feel like regular mobile apps without requiring developers to rebuild their interfaces.
 
 Connect to a device, save it once, and open its interface whenever you need it. No proprietary protocol, mandatory SDK, separate dashboard builder, or cloud account required.
 
 Developed by **mini MAKERSPACE** in Indonesia.
 
-> **Project status:** Planning and architecture design. The [project documentation](docs/README.md) covers hardware compatibility, session design, and the first iOS milestone. The features below describe the planned implementation.
+> **Project status:** The [Android](docs/android.md) and [iOS](docs/ios.md) prototype projects cover manually saved device interfaces. The [project documentation](docs/README.md) includes the architecture and hardware compatibility guide.
 
 ## Why Gapura?
 
@@ -41,7 +41,7 @@ The hardware developer remains in control of the interface. Gapura handles the e
 
 ## Features
 
-All features listed here are planned.
+The Android and iOS prototypes cover manual device profiles, HTTP/HTTPS WebView sessions, and explicit reconnection. The table describes the broader cross-platform design.
 
 | Feature | Description |
 | --- | --- |
@@ -255,11 +255,10 @@ Performance will be evaluated using release builds and real hardware. Planned me
 
 ### v0.1 — Native device launcher
 
-- [ ] Initialize Swift and Kotlin applications in one repository.
-- [ ] Add, edit, remove, and reopen saved device URLs.
-- [ ] Display HTTP/HTTPS interfaces with native WebViews and safe navigation.
-- [ ] Implement connection/error screens and standard HTTP caching.
-- [ ] Prevent unsafe cross-device session reuse, including on identical default IPs.
+- [x] Initialize a native Kotlin application.
+- [x] Add, edit, remove, and reopen saved device URLs on Android.
+- [x] Open HTTP/HTTPS interfaces with an isolated WebView and connection error states on Android.
+- [x] Add the native Swift application with saved device profiles and isolated WebKit sessions.
 - [ ] Test existing hardware web interfaces on physical iOS and Android devices.
 
 ### v0.2 — Seamless connectivity
@@ -284,7 +283,7 @@ Optional offline UI packages and additional device identification mechanisms may
 
 ## Repository structure
 
-The repository currently contains the project overview, license, and documentation. The planned monorepo layout is shown below.
+The native projects are under `android/` and `ios/`. The planned monorepo layout is shown below.
 
 ```text
 gapura/
@@ -298,7 +297,7 @@ gapura/
 │   ├── esp32/
 │   ├── pico-w/
 │   └── raspberry-pi/
-├── docs/                   # Architecture, hardware compatibility, and iOS plan
+├── docs/                   # Architecture, hardware compatibility, and development guides
 ├── README.md
 ├── LICENSE                 # Apache License 2.0
 └── CONTRIBUTING.md
@@ -306,7 +305,7 @@ gapura/
 
 ## Getting started with development
 
-Start with the [iOS prototype plan](docs/ios.md) for the initial scope, prerequisites, and physical-device checks. Use the [hardware compatibility guide](docs/hardware-compatibility.md) to prepare an existing device for testing. Build and signing instructions will follow when the native projects are initialized.
+Use the [Android prototype guide](docs/android.md) for the Kotlin app or the [iOS prototype guide](docs/ios.md) for the SwiftUI app. The [hardware compatibility guide](docs/hardware-compatibility.md) explains how to prepare an existing device for testing.
 
 ## Contributing
 

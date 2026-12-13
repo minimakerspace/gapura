@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gapura</string>
+    <string name="devices">Devices</string>
+    <string name="saved_devices">Saved devices</string>
+    <string name="empty_library">No saved devices</string>
+    <string name="empty_library_message">Join your device’s network, then add its web address.</string>
+    <string name="add_device">Add device</string>
+    <string name="edit">Edit</string>
+    <string name="edit_device">Edit device</string>
+    <string name="edit_device_named">Edit %1$s</string>
+    <string name="device_name">Device name</string>
+    <string name="address">Web address</string>
+    <string name="example_address">For example, http://192.168.4.1/</string>
+    <string name="save">Save</string>
+    <string name="remove">Remove</string>
+    <string name="remove_device">Remove device?</string>
+    <string name="remove_device_message">%1$s will be removed from this phone.</string>
+    <string name="name_required">Enter a name for this device.</string>
+    <string name="invalid_address">Enter a full HTTP or HTTPS address without a username or password.</string>
+    <string name="library_error">Couldn’t read saved devices</string>
+    <string name="library_error_message">Restart Gapura and try again.</string>
+    <string name="save_error">Couldn’t save your changes. Try again.</string>
+    <string name="device_unavailable">This saved device is unavailable.</string>
+    <string name="open_device">Open device</string>
+    <string name="open">Open</string>
+    <string name="wifi_settings">Wi-Fi settings</string>
+    <string name="try_again">Try again</string>
+    <string name="ready_title">Connect to the device</string>
+    <string name="ready_message">Join the device’s Wi-Fi network or a LAN that can reach it, then open the interface.</string>
+    <string name="loading">Loading device interface</string>
+    <string name="http_title">Open over HTTP?</string>
+    <string name="http_message">%1$s\n\nHTTP is unencrypted. Confirm you’re on the intended device network before opening it.</string>
+    <string name="webview_title">WebView sessions unavailable</string>
+    <string name="webview_message">Update Android System WebView or Chrome so Gapura can open a separate session for this device.</string>
+    <string name="connection_failed">Couldn’t open the device</string>
+    <string name="connection_failed_message">Check the device address and the phone’s Wi-Fi connection, then try again.</string>
+    <string name="timeout_message">The device took too long to respond. Check the network and try again.</string>
+    <string name="server_error">The device returned HTTP %1$d. Check its address or sign-in requirements.</string>
+    <string name="network_changed">Network changed</string>
+    <string name="network_changed_message">Check that you’re connected to the intended device network, then open a fresh session.</string>
+    <string name="certificate_error">Can’t verify the device certificate</string>
+    <string name="certificate_error_message">Check that the device’s HTTPS certificate is valid for this address and trusted by Android.</string>
+    <string name="navigation_blocked">The page uses a different address</string>
+    <string name="navigation_message">Save the other web address as a device to open it in Gapura.</string>
+    <string name="renderer_error">The device page stopped. Open a new session to try again.</string>
+</resources>

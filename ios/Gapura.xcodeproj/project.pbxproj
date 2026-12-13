@@ -1,0 +1,239 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A73000000000000000000020 /* GapuraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73000000000000000000010 /* GapuraApp.swift */; };
+		A73000000000000000000021 /* DeviceAddress.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73000000000000000000011 /* DeviceAddress.swift */; };
+		A73000000000000000000022 /* DeviceLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73000000000000000000012 /* DeviceLibrary.swift */; };
+		A73000000000000000000023 /* DeviceLibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73000000000000000000013 /* DeviceLibraryView.swift */; };
+		A73000000000000000000024 /* DeviceWebSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73000000000000000000014 /* DeviceWebSession.swift */; };
+		A73000000000000000000025 /* DeviceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A73000000000000000000015 /* DeviceView.swift */; };
+		A73000000000000000000027 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A73000000000000000000017 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A73000000000000000000006 /* Gapura.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Gapura.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A73000000000000000000010 /* GapuraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GapuraApp.swift; sourceTree = "<group>"; };
+		A73000000000000000000011 /* DeviceAddress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceAddress.swift; sourceTree = "<group>"; };
+		A73000000000000000000012 /* DeviceLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceLibrary.swift; sourceTree = "<group>"; };
+		A73000000000000000000013 /* DeviceLibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceLibraryView.swift; sourceTree = "<group>"; };
+		A73000000000000000000014 /* DeviceWebSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceWebSession.swift; sourceTree = "<group>"; };
+		A73000000000000000000015 /* DeviceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceView.swift; sourceTree = "<group>"; };
+		A73000000000000000000016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A73000000000000000000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A73000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A73000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				A73000000000000000000003 /* Gapura */,
+				A73000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A73000000000000000000003 /* Gapura */ = {
+			isa = PBXGroup;
+			children = (
+				A73000000000000000000010 /* GapuraApp.swift */,
+				A73000000000000000000011 /* DeviceAddress.swift */,
+				A73000000000000000000012 /* DeviceLibrary.swift */,
+				A73000000000000000000013 /* DeviceLibraryView.swift */,
+				A73000000000000000000014 /* DeviceWebSession.swift */,
+				A73000000000000000000015 /* DeviceView.swift */,
+				A73000000000000000000016 /* Info.plist */,
+				A73000000000000000000017 /* Assets.xcassets */,
+			);
+			path = Gapura;
+			sourceTree = "<group>";
+		};
+		A73000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A73000000000000000000006 /* Gapura.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A73000000000000000000005 /* Gapura */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A7300000000000000000000B /* Build configuration list for PBXNativeTarget "Gapura" */;
+			buildPhases = (
+				A73000000000000000000007 /* Sources */,
+				A73000000000000000000008 /* Frameworks */,
+				A73000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Gapura;
+			productName = Gapura;
+			productReference = A73000000000000000000006 /* Gapura.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A73000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A73000000000000000000005 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A7300000000000000000000A /* Build configuration list for PBXProject "Gapura" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A73000000000000000000002;
+			productRefGroup = A73000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A73000000000000000000005 /* Gapura */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A73000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A73000000000000000000027 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A73000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A73000000000000000000020 /* GapuraApp.swift in Sources */,
+				A73000000000000000000021 /* DeviceAddress.swift in Sources */,
+				A73000000000000000000022 /* DeviceLibrary.swift in Sources */,
+				A73000000000000000000023 /* DeviceLibraryView.swift in Sources */,
+				A73000000000000000000024 /* DeviceWebSession.swift in Sources */,
+				A73000000000000000000025 /* DeviceView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A7300000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A7300000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A7300000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Gapura/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.minimakerspace.gapura;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A7300000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Gapura/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.minimakerspace.gapura;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A7300000000000000000000A /* Build configuration list for PBXProject "Gapura" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7300000000000000000000C /* Debug */,
+				A7300000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A7300000000000000000000B /* Build configuration list for PBXNativeTarget "Gapura" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7300000000000000000000E /* Debug */,
+				A7300000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A73000000000000000000001 /* Project object */;
+}
